@@ -1,0 +1,325 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>1234</title>
+</head>
+<body>
+	<fieldset>
+	     <legend>if</legend>
+	<form name="frnl" method="GET" action="	">
+	enter a number : <input type="number" name="num" required>
+	<input type="submit" value="check" >
+	</form>
+	</fieldset>
+        
+<?php
+  if (isset($_GET['num'])) {
+    $number = $_GET['num'] ?? null;   
+
+   if ($number !== null) {
+       if ($number %2 == 0){
+          echo "number is even";
+       } else {
+          echo "number is odd";
+     }
+  }
+}
+?>
+</body>
+</html>
+      
+
+
+
+
+<?php
+$day = $_GET['day'] ?? null;
+
+if ($day !== null) {
+    $daysOfWeek = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+    $i = 1;
+
+    do {
+        if ($i == $day) {
+            echo $daysOfWeek[$i - 1];
+            break;
+        }
+        $i++;
+    } while ($i <= 7);
+
+    if ($day < 1 || $day > 7) {
+        echo "Invalid day! Please enter 1–7.";
+    }
+}
+?>
+
+
+
+
+<?php
+$num1= (int$_GET[num1];
+$num2= (int$_GET)[num2];
+$op= $.GET['operation'];
+echo="$num1";
+?>
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>If Statement</title>
+</head>
+<body>
+    <h2>If Statement Example</h2>
+    <form name="frn1" method="get" action="http://localhost:82/bsc/ifelse.php">
+        Enter a number: <input type="number" name="num" required>
+        <input type="submit" value="Check">
+    </form>
+
+</body>
+</html>
+
+<?php
+
+$number = $_GET['num'] ?? null;
+
+if($number !== null) {
+
+if($number>0) {
+ 	echo "number is positive";
+} else {
+	echo "number is negative";
+}
+}
+?>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>If Statement</title>
+</head>
+<body>
+    <h2>If Statement Example</h2>
+    <form name="frn1" method="get" action="">
+        Enter a number: <input type="number" name="num" required>
+        <input type="submit" value="Check">
+    </form>
+
+    <?php
+    $number = $_GET['num'] ?? null;   // if 'num' not set, $number = null
+
+    if ($number !== null) {
+        if ($number > 0) {
+            echo "The number $number is Positive.";
+        } else {
+            echo "The number $number is Negative or Zero.";
+        }
+    }
+    ?>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fibonacci Sequence</title>
+</head>
+<body>
+    <h2>Fibonacci Sequence Example</h2>
+    <form name="frn1" method="get" action="">
+        Enter a number: <input type="number" name="num" required>
+        <input type="submit" value="Generate">
+    </form>
+
+    <?php
+    $n = $_GET['num'] ?? null;  // null coalescing to avoid warning
+
+    if ($n !== null) {
+        $num1 = 0;
+        $num2 = 1;
+
+        echo "Fibonacci sequence up to $n terms:<br>";
+
+        for ($i = 1; $i <= $n; $i++) {
+            echo $num1 . " ";
+            $next = $num1 + $num2;
+            $num1 = $num2;
+            $num2 = $next;
+        }
+    }
+    ?>
+</body>
+</html>
+
+<?php
+// Integer
+$num1 = 10;
+$num2 = 20;
+
+// Float
+$pi = 3.14;
+
+// String
+$name = "nisha";
+
+// Boolean
+$isPHPfun = true;
+
+// Array
+$fruits = array("Apple", "Mango", "Banana");
+
+// Null
+$emptyVar = null;
+// Output data types
+echo "Integer Example: $num1 , $num2 <br>";
+echo "Float Example: $pi <br>";
+echo "String Example: $name <br>";
+echo "Boolean Example: $isPHPfun <br>";
+echo "Array Example: $fruits[0], $fruits[1], $fruits[2] <br>";
+echo "Null Example: $emptyVar <br><br>";
+
+// Updating variable values
+$name = "agrahari";
+
+
+echo "<br>After Updating:<br>";
+echo "Updated name: $name <br>";
+?>
+
+<?php
+// ---------- Type Casting (Explicit Conversion) ----------
+$num = "100";        // String
+$intNum = (int)$num; // Cast to Integer
+$floatNum = (float)$num; // Cast to Float
+
+echo "Original value: $num (String)<br>";
+echo "After casting to Integer: $intNum <br>";
+echo "After casting to Float: $floatNum <br><br>";
+
+// ---------- Type Juggling (Automatic Conversion) ----------
+$x = 10;    // Integer
+$y = "20";  // String
+
+$sum = $x + $y;        // PHP automatically converts string "20" to integer
+$product = $x * $y;    // automatic conversion during multiplication
+
+echo "Type Juggling Example: $x + $y = $sum <br>";
+echo "Type Juggling Example: $x * $y = $product <br>";
+?>
+
+
+?php
+$a = 10;
+$b = 5;
+
+// Arithmetic
+echo "Addition: " . ($a + $b) . "<br>";
+echo "Subtraction: " . ($a - $b) . "<br>";
+echo "Multiplication: " . ($a * $b) . "<br>";
+echo "Division: " . ($a / $b) . "<br>";
+
+//  Comparison
+echo "Is a > b? " . ($a > $b ? "True" : "False") . "<br>";
+echo "Is a == b? " . ($a == $b ? "True" : "False") . "<br>";
+?>
+
+
+<?php
+$str = " Hello PHP World! ";
+
+// String Functions
+echo "Original String: '$str'<br>";
+echo "Length: " . strlen($str) . "<br>";
+echo "Uppercase: " . strtoupper($str) . "<br>";
+echo "Lowercase: " . strtolower($str) . "<br>";
+echo "Trimmed: '" . trim($str) . "'<br>";
+echo "Substring (6,3): " . substr($str, 6, 3) . "<br>";
+
+// Regular Expression alternative using strpos()
+if (strpos($str, "PHP") !== false) {
+    echo "Match Found for 'PHP'<br>";
+} else {
+    echo "No Match Found<br>";
+}
+
+// Date and Time
+echo "Today is: " . date("d-m-Y H:i:s") . "<br>";
+
+// Null Type
+$value = null;
+echo "Is value null? " . (is_null($value) ? "Yes" : "No") . "<br>";
+?>
+
+
+<?php
+$number = 15;
+
+// if
+if ($number > 0) {
+    echo "Number is positive<br>";
+}
+
+// if-else
+if ($number % 2 == 0) {
+    echo "Number is Even<br>";
+} else {
+    echo "Number is Odd<br>";
+}
+
+// if-else-if
+if ($number < 10) {
+    echo "Number is less than 10<br>";
+} elseif ($number == 15) {
+    echo "Number is equal to 15<br>";
+} else {
+    echo "Number is greater than 10<br>";
+}
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Switch Statement - Days</title>
+</head>
+<body>
+    <h2>Switch Statement Example (Days of the Week)</h2>
+    <form name="frn1" method="get" action="http://localhost:82/bsc/sam.php">
+        Enter a day number (1-7): <input type="number" name="day" required>
+        <input type="submit" value="Check">
+    </form>
+
+    <?php
+    $day = $_GET['day'] ?? null;  // prevent warning
+
+    if ($day !== null) {
+        switch ($day) {
+            case 1:
+                echo "Sunday";
+                break;
+            case 2:
+                echo "Monday";
+                break;
+            case 3:
+                echo "Tuesday";
+                break;
+            case 4:
+                echo "Wednesday";
+                break;
+            case 5:
+                echo "Thursday";
+                break;
+            case 6:
+                echo "Friday";
+                break;
+            case 7:
+                echo "Saturday";
+                break;
+            default:
+                echo "Invalid day! Please enter 1–7.";
+        }
+    }
+    ?>
+</body>
+</html>
+
